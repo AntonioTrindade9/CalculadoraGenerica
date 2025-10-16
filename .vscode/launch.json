@@ -1,0 +1,12 @@
+{
+    "name": "Launch NomeDoProjeto",
+    "request": "launch",
+    "type": "Firefox",
+    "file": "${workspaceFolder}/index.html",
+    "webRoot": "${workspaceFolder}",
+    "configurations": [
+    
+        
+
+    ]
+}

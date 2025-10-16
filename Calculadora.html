@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <script src="Calculadora.js" defer></script>
+</head>
+    <body>
+        <link rel="stylesheet" href="Calculadora.css">
+        <body>
+            <input type="text" id="display" readonly>
+            <div id="buttons">
+
+                <button onclick="ShowOnDisplay('7')">7</button>
+                <button onclick="ShowOnDisplay('8')">8</button>
+                <button onclick="ShowOnDisplay('9')">9</button>
+                <button onclick="ShowOnDisplay('/')">/</button>
+                <button onclick="ClearDisplay()">Clear</button>
+                <br>
+                <button onclick="ShowOnDisplay('4')">4</button>
+                <button onclick="ShowOnDisplay('5')">5</button>
+                <button onclick="ShowOnDisplay('6')">6</button>
+                <button onclick="ShowOnDisplay('*')">*</button>
+                <br>
+                <button onclick="ShowOnDisplay('1')">1</button>
+                <button onclick="ShowOnDisplay('2')">2</button>
+                <button onclick="ShowOnDisplay('3')">3</button>
+                <button onclick="ShowOnDisplay('-')">-</button>
+                <br>
+                <button onclick="ShowOnDisplay('0')">0</button>
+                <button onclick="ShowOnDisplay('.')">.</button>
+                <button onclick="calculate()">=</button>
+                <button onclick="ShowOnDisplay('+')">+</button>
+            </div>
+        </body>
+    </body>
+</html>

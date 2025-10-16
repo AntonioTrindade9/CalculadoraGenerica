@@ -1,0 +1,21 @@
+button{
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+input{
+    position: absolute;
+    justify-content: center;
+    align-items: center;
+    top: 100px;
+    border-width: 10px;
+    width: 300px;
+    height: 50px;
+    font-size: 30px;
+}
